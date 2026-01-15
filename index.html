@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CSS vs Reality</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>CSS vs Reality</h1>
+  <p>When visual cues lie.</p>
+</header>
+
+<main class="grid">
+
+  <!-- Case 1 -->
+  <article class="card fake-disabled">
+    <button>Submit</button>
+    <p class="truth">Looks disabled. Still clickable.</p>
+  </article>
+
+  <!-- Case 2 -->
+  <article class="card fake-clickable">
+    <div class="box">Click me</div>
+    <p class="truth">Looks interactive. Does nothing.</p>
+  </article>
+
+  <!-- Case 3 -->
+  <article class="card fake-broken">
+    <input placeholder="Looks broken" />
+    <p class="truth">Looks broken. Works perfectly.</p>
+  </article>
+
+  <!-- Case 4 -->
+  <article class="card fake-safe">
+    <button>Delete account</button>
+    <p class="truth">Looks harmless. It's destructive.</p>
+  </article>
+
+</main>
+
+<footer>
+  <p>Design is a promise.</p>
+</footer>
+
+</body>
+</html>

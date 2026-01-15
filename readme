@@ -1,0 +1,38 @@
+# CSS vs Reality
+
+A UX experiment exploring the gap between visual signals and actual behavior.
+
+## Why this exists
+
+Interfaces make promises.
+
+A button that looks disabled promises safety.
+A bright green button promises harmlessness.
+A clickable-looking element promises interaction.
+
+Those promises are often false.
+
+## What this project shows
+
+Each example demonstrates how CSS alone can:
+- Suggest interactivity without behavior
+- Hide dangerous actions behind friendly visuals
+- Create false affordances
+
+## Key takeaway
+
+Design is not decoration.
+Design is communication.
+
+Breaking that contract breaks trust.
+
+## Tech
+- HTML
+- CSS
+- Zero frameworks
+- Minimal JavaScript (optional)
+
+## Who this is for
+- Designers
+- Frontend developers
+- Anyone who builds interfaces for humans
